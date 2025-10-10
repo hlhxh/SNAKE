@@ -4,8 +4,9 @@
 
 #include"snake.h"
 
+//光标位置函数，目的不干扰游戏
 void showscore(void)
-{	//调整光标位置至不干扰游戏
+{	
 	COORD coord;
 	coord.X = 0;
 	coord.Y = HIGH + 2;
@@ -16,6 +17,7 @@ void showscore(void)
 	printf("成绩为：%d\n", score);
 }
 
+//对蛇初始化
 void initSnake(void)
 {
 	snake.size = 2;
@@ -72,6 +74,8 @@ void initFood(void)
 	food.Y = rand() % HIGH ;
 
 }
+
+//初始化墙体
 void initWall(void)
 {
 	for (size_t i = 0; i <= HIGH; i++)
@@ -95,6 +99,7 @@ void initWall(void)
 	}
 }
 
+//游戏规则设定
 void playGame(void)
 {
 	char key = 'd';
