@@ -2,7 +2,7 @@
 
 //引入自定义头文件
 
-#include"snake.h"
+#include"SNAKE/snake.h"
 
 
 int main(void)

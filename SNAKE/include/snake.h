@@ -51,4 +51,4 @@ void initWall(void);
 void showscore(void);
 
 
-#endif
+//#endif
