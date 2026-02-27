@@ -1,22 +1,31 @@
 cmake_minimum_required(VERSION 3.10)
+
+# 项目名称与语言 / Project name and language.
+# 新手提示：这里写 C 表示按 C 语言编译，而不是 C++。
+# Beginner note: C here means compile as C, not C++.
 project(SnakeGame C)
 
-# 设置C标准
+# 指定 C 语言标准 / Set C language standard.
+# 显式指定可避免不同编译器默认值不一致。
+# Explicit setting avoids compiler default differences.
 set(CMAKE_C_STANDARD 99)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 
-# 创建可执行文件 - 显式列出源文件（推荐）
+# 由以下源文件生成可执行文件 snake_game。
+# Build executable snake_game from these source files.
 add_executable(snake_game 
     src/main.c
     src/snake.c
 )
 
-# 包含目录 - 使用现代语法
+# 添加头文件搜索路径 include/。
+# Add include path include/ so #include "snake.h" can be resolved.
+# PRIVATE 表示仅当前目标使用该路径 / PRIVATE means only this target uses it.
 target_include_directories(snake_game PRIVATE include)
 
-# Windows特定库链接（如果需要）
+# Windows 下链接系统库。
+# Link Windows system libraries on WIN32 builds.
 if(WIN32)
-    # 如果你的代码使用了Windows API，可能需要链接这些库
     target_link_libraries(snake_game PRIVATE 
         kernel32.lib user32.lib gdi32.lib winspool.lib
     )

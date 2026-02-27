@@ -1,0 +1,3 @@
+D:/desktop/编程/SNAKE/SNAKE/build/CMakeFiles/snake_game.dir
+D:/desktop/编程/SNAKE/SNAKE/build/CMakeFiles/ALL_BUILD.dir
+D:/desktop/编程/SNAKE/SNAKE/build/CMakeFiles/ZERO_CHECK.dir

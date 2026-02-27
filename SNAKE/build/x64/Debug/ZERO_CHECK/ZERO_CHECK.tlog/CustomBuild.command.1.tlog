@@ -1,0 +1,10 @@
+^D:\DESKTOP\编程\SNAKE\SNAKE\BUILD\CMAKEFILES\8985FA8B83315C03D790DB3A142723E3\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/desktop/编程/SNAKE/SNAKE -BD:/desktop/编程/SNAKE/SNAKE/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/desktop/编程/SNAKE/SNAKE/build/SnakeGame.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
