@@ -1,6 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 
-ss// main.c 作用说明 / main.c purpose:
+// main.c 作用说明 / main.c purpose:
 // 这个文件只负责启动流程编排，不放具体游戏规则。
 // This file only orchestrates startup flow and does not contain game mechanics.
 
